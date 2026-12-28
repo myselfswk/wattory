@@ -1,0 +1,19 @@
+[package]
+name = "wattory-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+eframe.workspace = true
+egui_plot.workspace = true
+serde_json.workspace = true
+time.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+wattory-analytics.workspace = true
+wattory-collector.workspace = true
+wattory-domain.workspace = true
+wattory-storage.workspace = true
+wattory-widgets.workspace = true

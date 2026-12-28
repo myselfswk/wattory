@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "snapshots": [
+    {
+      "battery_id": "bat0",
+      "name": "Internal Battery",
+      "is_present": true,
+      "state": "Discharging",
+      "source_kind": "Battery",
+      "percent": { "value": 39.0, "status": "Stale", "source": "SystemReported", "unit": "%", "note": "Last sample is 15 minutes old" },
+      "voltage_volts": { "value": 3.82, "status": "Stale", "source": "Measured", "unit": "V", "note": null },
+      "current_amps": { "value": -0.65, "status": "Stale", "source": "Measured", "unit": "A", "note": null },
+      "power_watts": { "value": -2.483, "status": "Stale", "source": "Derived", "unit": "W", "note": null },
+      "energy_wh": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "Wh", "note": null },
+      "energy_full_wh": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "Wh", "note": null },
+      "energy_design_wh": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "Wh", "note": null },
+      "charge_ah": { "value": 1.83, "status": "Stale", "source": "SystemReported", "unit": "Ah", "note": null },
+      "charge_full_ah": { "value": 4.70, "status": "Stale", "source": "SystemReported", "unit": "Ah", "note": null },
+      "charge_design_ah": { "value": 5.00, "status": "Stale", "source": "SystemReported", "unit": "Ah", "note": null },
+      "cycle_count": { "value": 284, "status": "Stale", "source": "SystemReported", "unit": "cycles", "note": null },
+      "temperature_c": { "value": 29.1, "status": "Stale", "source": "Measured", "unit": "C", "note": null },
+      "time_to_empty_seconds": { "value": null, "status": "Stale", "source": "Estimated", "unit": "s", "note": "Sample too old for reliable estimate" },
+      "time_to_full_seconds": { "value": null, "status": "Unsupported", "source": "Estimated", "unit": "s", "note": null },
+      "collected_at": "2026-12-28T15:15:00Z",
+      "freshness": "Stale",
+      "platform": "android",
+      "source_api": "BatteryManager",
+      "capabilities": {
+        "supports_voltage": true,
+        "supports_current": true,
+        "supports_power": true,
+        "supports_temperature": true,
+        "supports_design_capacity": true,
+        "supports_full_capacity": true,
+        "supports_cycle_count": true,
+        "supports_time_to_empty": false,
+        "supports_time_to_full": false,
+        "supports_multiple_batteries": false
+      },
+      "raw_readings": {}
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <!-- Adaptive icon safe zone centered at (256, 256), scaled ~0.72 so nothing clips in circle/squircle masks -->
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.72"
+        android:scaleY="0.72">
+        <!-- Gauge track -->
+        <path
+            android:pathData="M256,88 A168,168 0 1,1 255.9,88"
+            android:strokeWidth="26"
+            android:strokeColor="#FF1A2940" />
+
+        <!-- Signature Blue -> Teal -> Emerald gauge arc -->
+        <path
+            android:pathData="M137.2,374.8 A168,168 0 1,1 374.8,374.8"
+            android:strokeWidth="26"
+            android:strokeLineCap="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="120"
+                    android:startY="380"
+                    android:endX="390"
+                    android:endY="120"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#FF2563EB" />
+                    <item android:offset="0.5" android:color="#FF14B8A6" />
+                    <item android:offset="1.0" android:color="#FF22C55E" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Battery terminal -->
+        <path
+            android:fillColor="#FF34D399"
+            android:pathData="M233,132 L279,132 A7,7 0 0,1 286,139 L286,143 A7,7 0 0,1 279,150 L233,150 A7,7 0 0,1 226,143 L226,139 A7,7 0 0,1 233,132 Z" />
+
+        <!-- Battery body -->
+        <path
+            android:fillColor="#FF101C2E"
+            android:pathData="M210,156 L302,156 A26,26 0 0,1 328,182 L328,338 A26,26 0 0,1 302,364 L210,364 A26,26 0 0,1 184,338 L184,182 A26,26 0 0,1 210,156 Z"
+            android:strokeWidth="12"
+            android:strokeColor="#FF14B8A6" />
+
+        <!-- Inner subtle emerald fill -->
+        <path
+            android:fillAlpha="0.30"
+            android:fillColor="#FF10B981"
+            android:pathData="M214,224 L298,224 A16,16 0 0,1 314,240 L314,334 A16,16 0 0,1 298,350 L214,350 A16,16 0 0,1 198,334 L198,240 A16,16 0 0,1 214,224 Z" />
+
+        <!-- 'W' Energy Pulse Wave -->
+        <path
+            android:pathData="M164,260 L198,260 L218,308 L256,206 L294,308 L314,260 L348,260"
+            android:strokeWidth="18"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

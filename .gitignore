@@ -1,0 +1,32 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# Rust / Cargo
+target/
+desktop/target/
+desktop/packaging/dist/
+**/*.rs.bk
+
+# Android / Gradle
+mobile/.gradle/
+mobile/build/
+mobile/app/build/
+mobile/local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+captures/
+
+# Logs & Temp
+*.log
+*.tmp

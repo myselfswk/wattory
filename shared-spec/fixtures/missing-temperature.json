@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "snapshots": [
+    {
+      "battery_id": "bat0",
+      "name": "Laptop Battery",
+      "is_present": true,
+      "state": "Discharging",
+      "source_kind": "Battery",
+      "percent": { "value": 51.0, "status": "Supported", "source": "SystemReported", "unit": "%", "note": null },
+      "voltage_volts": { "value": 11.1, "status": "Supported", "source": "Measured", "unit": "V", "note": null },
+      "current_amps": { "value": -1.4, "status": "Supported", "source": "Measured", "unit": "A", "note": null },
+      "power_watts": { "value": -15.54, "status": "Supported", "source": "Derived", "unit": "W", "note": null },
+      "energy_wh": { "value": 24.5, "status": "Supported", "source": "SystemReported", "unit": "Wh", "note": null },
+      "energy_full_wh": { "value": 48.0, "status": "Supported", "source": "SystemReported", "unit": "Wh", "note": null },
+      "energy_design_wh": { "value": 52.0, "status": "Supported", "source": "SystemReported", "unit": "Wh", "note": null },
+      "charge_ah": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "Ah", "note": null },
+      "charge_full_ah": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "Ah", "note": null },
+      "charge_design_ah": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "Ah", "note": null },
+      "cycle_count": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "cycles", "note": "Not reported by firmware" },
+      "temperature_c": { "value": null, "status": "Unsupported", "source": "Measured", "unit": "C", "note": "OS/driver does not expose temperature" },
+      "time_to_empty_seconds": { "value": 5675, "status": "Supported", "source": "Estimated", "unit": "s", "note": null },
+      "time_to_full_seconds": { "value": null, "status": "Unsupported", "source": "Estimated", "unit": "s", "note": null },
+      "collected_at": "2026-12-28T15:20:00Z",
+      "freshness": "Live",
+      "platform": "windows",
+      "source_api": "Win32_Battery",
+      "capabilities": {
+        "supports_voltage": true,
+        "supports_current": true,
+        "supports_power": true,
+        "supports_temperature": false,
+        "supports_design_capacity": true,
+        "supports_full_capacity": true,
+        "supports_cycle_count": false,
+        "supports_time_to_empty": true,
+        "supports_time_to_full": false,
+        "supports_multiple_batteries": true
+      },
+      "raw_readings": { "EstimatedChargeRemaining": "51" }
+    }
+  ]
+}

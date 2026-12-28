@@ -1,0 +1,46 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/wattory-domain",
+    "crates/wattory-collector",
+    "crates/wattory-storage",
+    "crates/wattory-analytics",
+    "crates/wattory-widgets",
+    "crates/wattory-app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+# UI & Plotting (pure Rust, glow renderer for lighter native footprint)
+eframe = { version = "0.38.1", default-features = false, features = ["accesskit", "default_fonts", "glow", "persistence", "wayland", "x11"] }
+egui_plot = "0.39.0"
+tray-icon = "0.29.0"
+
+# Battery & OS Collectors
+battery = "0.7.8"
+
+# Persistence
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+directories = "6.0.0"
+
+# Serialization & Time
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+time = { version = "0.3.55", features = ["formatting", "parsing", "serde"] }
+
+# Error Handling & Diagnostics
+thiserror = "2.0.27"
+anyhow = "1.0.105"
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
+
+# Internal Crates
+wattory-domain = { path = "crates/wattory-domain" }
+wattory-collector = { path = "crates/wattory-collector" }
+wattory-storage = { path = "crates/wattory-storage" }
+wattory-analytics = { path = "crates/wattory-analytics" }
+wattory-widgets = { path = "crates/wattory-widgets" }

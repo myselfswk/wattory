@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "snapshots": [
+    {
+      "battery_id": "none",
+      "name": "No Battery Detected",
+      "is_present": false,
+      "state": "Unknown",
+      "source_kind": "Ac",
+      "percent": { "value": null, "status": "NotPresent", "source": "SystemReported", "unit": "%", "note": "Desktop workstation without battery" },
+      "voltage_volts": { "value": null, "status": "NotPresent", "source": "Measured", "unit": "V", "note": null },
+      "current_amps": { "value": null, "status": "NotPresent", "source": "Measured", "unit": "A", "note": null },
+      "power_watts": { "value": null, "status": "NotPresent", "source": "Derived", "unit": "W", "note": null },
+      "energy_wh": { "value": null, "status": "NotPresent", "source": "SystemReported", "unit": "Wh", "note": null },
+      "energy_full_wh": { "value": null, "status": "NotPresent", "source": "SystemReported", "unit": "Wh", "note": null },
+      "energy_design_wh": { "value": null, "status": "NotPresent", "source": "SystemReported", "unit": "Wh", "note": null },
+      "charge_ah": { "value": null, "status": "NotPresent", "source": "SystemReported", "unit": "Ah", "note": null },
+      "charge_full_ah": { "value": null, "status": "NotPresent", "source": "SystemReported", "unit": "Ah", "note": null },
+      "charge_design_ah": { "value": null, "status": "NotPresent", "source": "SystemReported", "unit": "Ah", "note": null },
+      "cycle_count": { "value": null, "status": "NotPresent", "source": "SystemReported", "unit": "cycles", "note": null },
+      "temperature_c": { "value": null, "status": "NotPresent", "source": "Measured", "unit": "C", "note": null },
+      "time_to_empty_seconds": { "value": null, "status": "NotPresent", "source": "Estimated", "unit": "s", "note": null },
+      "time_to_full_seconds": { "value": null, "status": "NotPresent", "source": "Estimated", "unit": "s", "note": null },
+      "collected_at": "2026-12-28T15:35:00Z",
+      "freshness": "Unavailable",
+      "platform": "windows",
+      "source_api": "GetSystemPowerStatus",
+      "capabilities": {
+        "supports_voltage": false,
+        "supports_current": false,
+        "supports_power": false,
+        "supports_temperature": false,
+        "supports_design_capacity": false,
+        "supports_full_capacity": false,
+        "supports_cycle_count": false,
+        "supports_time_to_empty": false,
+        "supports_time_to_full": false,
+        "supports_multiple_batteries": false
+      },
+      "raw_readings": { "BatteryFlag": "128" }
+    }
+  ]
+}

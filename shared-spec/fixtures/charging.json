@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "snapshots": [
+    {
+      "battery_id": "bat0",
+      "name": "Phone Battery",
+      "is_present": true,
+      "state": "Charging",
+      "source_kind": "Usb",
+      "percent": { "value": 82.0, "status": "Supported", "source": "SystemReported", "unit": "%", "note": null },
+      "voltage_volts": { "value": 4.10, "status": "Supported", "source": "Measured", "unit": "V", "note": null },
+      "current_amps": { "value": 2.05, "status": "Supported", "source": "Measured", "unit": "A", "note": null },
+      "power_watts": { "value": 8.405, "status": "Supported", "source": "Derived", "unit": "W", "note": "Estimated battery-side power" },
+      "energy_wh": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "Wh", "note": null },
+      "energy_full_wh": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "Wh", "note": null },
+      "energy_design_wh": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "Wh", "note": null },
+      "charge_ah": { "value": 3.854, "status": "Supported", "source": "SystemReported", "unit": "Ah", "note": null },
+      "charge_full_ah": { "value": 4.700, "status": "Supported", "source": "SystemReported", "unit": "Ah", "note": null },
+      "charge_design_ah": { "value": 5.000, "status": "Supported", "source": "SystemReported", "unit": "Ah", "note": null },
+      "cycle_count": { "value": 284, "status": "Supported", "source": "SystemReported", "unit": "cycles", "note": null },
+      "temperature_c": { "value": 32.0, "status": "Supported", "source": "Measured", "unit": "C", "note": null },
+      "time_to_empty_seconds": { "value": null, "status": "Unsupported", "source": "Estimated", "unit": "s", "note": "Charging" },
+      "time_to_full_seconds": { "value": 4320, "status": "Supported", "source": "Estimated", "unit": "s", "note": null },
+      "collected_at": "2026-12-28T15:05:00Z",
+      "freshness": "Live",
+      "platform": "android",
+      "source_api": "BatteryManager",
+      "capabilities": {
+        "supports_voltage": true,
+        "supports_current": true,
+        "supports_power": true,
+        "supports_temperature": true,
+        "supports_design_capacity": true,
+        "supports_full_capacity": true,
+        "supports_cycle_count": true,
+        "supports_time_to_empty": false,
+        "supports_time_to_full": true,
+        "supports_multiple_batteries": false
+      },
+      "raw_readings": {
+        "BATTERY_PROPERTY_CURRENT_NOW_UA": "2050000",
+        "EXTRA_VOLTAGE_MV": "4100",
+        "EXTRA_TEMPERATURE_DECIC": "320"
+      }
+    }
+  ]
+}

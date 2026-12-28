@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "snapshots": [
+    {
+      "battery_id": "bat0",
+      "name": "Internal Battery",
+      "is_present": true,
+      "state": "Discharging",
+      "source_kind": "Battery",
+      "percent": { "value": 64.0, "status": "Supported", "source": "SystemReported", "unit": "%", "note": null },
+      "voltage_volts": { "value": 11.42, "status": "Supported", "source": "Measured", "unit": "V", "note": null },
+      "current_amps": { "value": -1.18, "status": "Supported", "source": "Measured", "unit": "A", "note": "Negative denotes discharge" },
+      "power_watts": { "value": -13.4756, "status": "Supported", "source": "Derived", "unit": "W", "note": "Derived from voltage * current" },
+      "energy_wh": { "value": 36.1, "status": "Supported", "source": "SystemReported", "unit": "Wh", "note": null },
+      "energy_full_wh": { "value": 56.4, "status": "Supported", "source": "SystemReported", "unit": "Wh", "note": null },
+      "energy_design_wh": { "value": 60.0, "status": "Supported", "source": "SystemReported", "unit": "Wh", "note": null },
+      "charge_ah": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "Ah", "note": null },
+      "charge_full_ah": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "Ah", "note": null },
+      "charge_design_ah": { "value": null, "status": "Unsupported", "source": "SystemReported", "unit": "Ah", "note": null },
+      "cycle_count": { "value": 98, "status": "Supported", "source": "SystemReported", "unit": "cycles", "note": null },
+      "temperature_c": { "value": 30.5, "status": "Supported", "source": "Measured", "unit": "C", "note": null },
+      "time_to_empty_seconds": { "value": 9640, "status": "Supported", "source": "Estimated", "unit": "s", "note": null },
+      "time_to_full_seconds": { "value": null, "status": "Unsupported", "source": "Estimated", "unit": "s", "note": null },
+      "collected_at": "2026-12-28T15:10:00Z",
+      "freshness": "Live",
+      "platform": "macos",
+      "source_api": "IOPowerSources",
+      "capabilities": {
+        "supports_voltage": true,
+        "supports_current": true,
+        "supports_power": true,
+        "supports_temperature": true,
+        "supports_design_capacity": true,
+        "supports_full_capacity": true,
+        "supports_cycle_count": true,
+        "supports_time_to_empty": true,
+        "supports_time_to_full": false,
+        "supports_multiple_batteries": true
+      },
+      "raw_readings": {
+        "CurrentCapacity": "64",
+        "Voltage": "11420",
+        "InstantAmperage": "-1180"
+      }
+    }
+  ]
+}
